@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Before After Slider</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="heading">Before & After Slider</h1>
+
+      <div class="slider-wrapper">
+        <div class="slider-container">
+          <div class="image-container before-image">
+            <img
+              src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800"
+              alt="Before"
+              id="beforeImg"
+            />
+            <div class="label before-label">Before</div>
+          </div>
+
+          <div class="image-container after-image" id="afterImage">
+            <img
+              src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800"
+              alt="After"
+              id="afterImg"
+            />
+            <div class="label after-label">After</div>
+          </div>
+
+          <div class="slider-handle" id="sliderHandle">
+            <div class="handle-line"></div>
+            <div class="handle-circle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M8 12L16 12M12 8L12 16"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
